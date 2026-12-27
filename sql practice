@@ -1,0 +1,13 @@
+-- Create a small sales table
+CREATE TABLE sales (
+    product VARCHAR(50),
+    amount INT
+);
+
+-- Add sample data
+INSERT INTO sales VALUES ('Pen', 20), ('Book', 150), ('Pen', 30);
+
+-- Total sales for each product
+SELECT product, SUM(amount) AS total_sales
+FROM sales
+GROUP BY product;
